@@ -1,5 +1,8 @@
 package com.yc.zp;
 
+import java.util.ArrayList;
+import java.util.List;
+
 /**
  * @Author liuyachao123
  * @Date 2022/8/31 11:02
@@ -50,7 +53,8 @@ public class TestThread2 {
 
 
     public static void main(String[] args) {
-
+        List<Integer> list = new ArrayList<>();
+        list.add(1);
         TestThread2 testThread2 = new TestThread2();
         System.out.println(123123);
 //        Thread thread1 = new Thread() {
