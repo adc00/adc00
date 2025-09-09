@@ -37,6 +37,7 @@ public class SynchronizedCollections<T> {
         T t = null;
         while (lists.size() == 0) {
             try {
+
                 this.wait();
             } catch (InterruptedException e) {
                 e.printStackTrace();
