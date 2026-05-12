@@ -47,7 +47,6 @@ public class SynchronizedCollections<T> {
         count--;
         this.notifyAll();//通知生产者进行生产
         return t;
-
     }
 
     public static void main(String[] args) {
